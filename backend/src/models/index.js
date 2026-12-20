@@ -1,0 +1,15 @@
+export { User } from './user.model.js';
+export { University } from './university.model.js';
+export { College } from './college.model.js';
+export { Course } from './course.model.js';
+export { Program } from './program.model.js';
+export { Fee } from './fee.model.js';
+export { Admission } from './admission.model.js';
+export { Placement } from './placement.model.js';
+export { Review } from './review.model.js';
+export { Shortlist } from './shortlist.model.js';
+export { Comparison } from './comparison.model.js';
+export { Enquiry } from './enquiry.model.js';
+export { Source } from './source.model.js';
+export { AuditLog } from './auditLog.model.js';
+export * from './constants.js';
